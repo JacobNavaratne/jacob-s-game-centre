@@ -32,7 +32,7 @@ echo.
 :: -------------------------------
 echo Downloading latest files...
 
-set "ZIP_URL=https://github.com/SmartSparkCoding/jacob-s-game-centre/archive/refs/heads/main.zip"
+set "ZIP_URL=https://github.com/JacobNavaratne/jacob-s-game-centre/archive/refs/heads/main.zip"
 set "TEMP_ZIP=%TEMP%\gc_update.zip"
 set "TEMP_EXTRACT=%TEMP%\gc_update"
 
